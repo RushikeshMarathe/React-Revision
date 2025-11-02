@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Jessica Wise",
+    "role": "Software Engineer",
+    "image": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Michael Scott",
+    "role": "Product Manager",
+    "image": "https://randomuser.me/api/portraits/men/46.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Olivia Martinez",
+    "role": "UI/UX Designer",
+    "image": "https://randomuser.me/api/portraits/women/68.jpg"
+  }
+]
